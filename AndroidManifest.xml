@@ -27,6 +27,7 @@
         <activity
             android:name=".activities.EnrollActivity"
             android:exported="true"
+            android:permission="android.permission.MANAGE_BIOMETRIC"
             android:excludeFromRecents="true"
             android:launchMode="standard"
             android:screenOrientation="portrait"
